@@ -6,6 +6,8 @@ Este planeamiento consta que esta es la opinion unica y bajo el criterio del cre
 -Planeamiento
 ***
 -Wireframe
+***
+
 -Front-end
 ### Segundo Trimestre:
 -Front-end
