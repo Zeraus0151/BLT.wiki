@@ -3,7 +3,7 @@ Este es el cronograma que he hecho basado en mis conocimientos y en lo que piens
 Este planeamiento consta que esta es la opinion unica y bajo el criterio del creador:
 
 ### Primer Trimestre:
--Planeamiento`<br />`
+-Planeamiento***
 -Wireframe
 -Front-end
 ### Segundo Trimestre:
